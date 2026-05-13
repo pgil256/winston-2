@@ -146,7 +146,7 @@ function Slippers({ bone }: ProceduralAccessoryProps): JSX.Element {
   );
 }
 
-export const PROCEDURAL_ACCESSORIES: Readonly<Record<string, ComponentType<ProceduralAccessoryProps>>> = {
+export const PROCEDURAL_ACCESSORIES = {
   TopHat,
   PartyHat,
   WitchHat,
@@ -167,4 +167,8 @@ export const PROCEDURAL_ACCESSORIES: Readonly<Record<string, ComponentType<Proce
   Socks: ({ bone }) => <Socks bone={bone ?? 'paw_L'} />,
   Boots: ({ bone }) => <Boots bone={bone ?? 'paw_L'} />,
   Slippers,
-};
+} satisfies Readonly<Record<string, ComponentType<ProceduralAccessoryProps>>>;
+
+export type ProceduralAccessoryId = keyof typeof PROCEDURAL_ACCESSORIES;
+
+export const PROCEDURAL_ACCESSORY_IDS = Object.keys(PROCEDURAL_ACCESSORIES) as ProceduralAccessoryId[];

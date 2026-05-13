@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { WARDROBE_ANCHORS } from './anchors';
+import { PROCEDURAL_ACCESSORY_IDS } from './procedural';
 import { allWardrobeItems, getWardrobeItem, itemsForSlot } from './registry';
 import { WARDROBE_SLOTS } from './types';
 
@@ -58,6 +59,30 @@ describe('wardrobe registry', () => {
       if (item.kind !== 'glb') continue;
       expect(item.assetPath.startsWith('/models/accessories/')).toBe(true);
       expect(hasPublicAccessoryGlb(item.assetPath)).toBe(true);
+    }
+  });
+
+  it('resolves every procedural component name', () => {
+    for (const item of allWardrobeItems) {
+      if (item.kind !== 'procedural') continue;
+      expect(PROCEDURAL_ACCESSORY_IDS).toContain(item.component);
+    }
+  });
+
+  it('ships a GLB-backed costume batch beyond the original samples', () => {
+    const glbIds = allWardrobeItems.filter((item) => item.kind === 'glb').map((item) => item.id);
+    expect(glbIds).toEqual(expect.arrayContaining([
+      'khronos-shades',
+      'spectrum-charm',
+      'clearcoat-shield',
+    ]));
+    expect(glbIds.length).toBeGreaterThanOrEqual(7);
+  });
+
+  it('keeps GLB item filenames project-specific and readable', () => {
+    for (const item of allWardrobeItems) {
+      if (item.kind !== 'glb') continue;
+      expect(item.assetPath).toMatch(/^\/models\/accessories\/[a-z0-9-]+\.glb$/);
     }
   });
 });
