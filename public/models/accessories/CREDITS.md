@@ -1,6 +1,6 @@
 # Accessory Model Credits
 
-These GLB wardrobe accessories come from the Khronos glTF Sample Assets repository. All listed models are licensed Creative Commons CC0.
+These GLB wardrobe accessories come from the Khronos glTF Sample Assets repository. Each section lists the specific source, license, and credit line for the included file.
 
 ## Box Vertex Colors
 
@@ -34,19 +34,19 @@ These GLB wardrobe accessories come from the Khronos glTF Sample Assets reposito
 
 - Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SunglassesKhronos
 - License: Creative Commons Attribution 4.0 International
-- Credit: Eric Chadwick for model, textures, and README images; Khronos Group for logo marks
+- Credit: Darmstadt Graphics Group GmbH; Eric Chadwick for model, textures, and README images; Khronos Group logo and 3D Commerce logo marks
 - Included file: `khronos-shades.glb`
 
 ## Animated Colors Cube
 
 - Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AnimatedColorsCube
 - License: Creative Commons CC0
-- Credit: Khronos for Everything
+- Credit: Ed Mackey for Everything
 - Included file: `spectrum-charm.glb`
 
 ## Clear Coat Car Paint
 
 - Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ClearCoatCarPaint
 - License: Creative Commons CC0
-- Credit: Khronos for Everything
+- Credit: Eric Chadwick for Everything
 - Included file: `clearcoat-shield.glb`

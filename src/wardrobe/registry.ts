@@ -38,19 +38,19 @@ const KHRONOS_COSTUME_SOURCES = {
     name: 'Khronos glTF Sample Assets - Sunglasses Khronos',
     url: 'https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SunglassesKhronos',
     license: 'CC-BY-4.0',
-    attribution: 'Eric Chadwick for model, textures, and README images; Khronos Group for logo marks',
+    attribution: 'Darmstadt Graphics Group GmbH; Eric Chadwick for model, textures, and README images; Khronos Group logo and 3D Commerce logo marks',
   },
   animatedColorsCube: {
     name: 'Khronos glTF Sample Assets - Animated Colors Cube',
     url: 'https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AnimatedColorsCube',
     license: 'CC0',
-    attribution: 'Khronos for Everything',
+    attribution: 'Ed Mackey for Everything',
   },
   clearCoatCarPaint: {
     name: 'Khronos glTF Sample Assets - Clear Coat Car Paint',
     url: 'https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ClearCoatCarPaint',
     license: 'CC0',
-    attribution: 'Khronos for Everything',
+    attribution: 'Eric Chadwick for Everything',
   },
 } as const;
 
