@@ -29,3 +29,24 @@ These GLB wardrobe accessories come from the Khronos glTF Sample Assets reposito
 - License: Creative Commons CC0
 - Credit: Khronos for Everything
 - Included file: `sample-motion-cube.glb`
+
+## Sunglasses Khronos
+
+- Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SunglassesKhronos
+- License: Creative Commons Attribution 4.0 International
+- Credit: Eric Chadwick for model, textures, and README images; Khronos Group for logo marks
+- Included file: `khronos-shades.glb`
+
+## Animated Colors Cube
+
+- Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AnimatedColorsCube
+- License: Creative Commons CC0
+- Credit: Khronos for Everything
+- Included file: `spectrum-charm.glb`
+
+## Clear Coat Car Paint
+
+- Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ClearCoatCarPaint
+- License: Creative Commons CC0
+- Credit: Khronos for Everything
+- Included file: `clearcoat-shield.glb`
