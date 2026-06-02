@@ -33,6 +33,27 @@ const KHRONOS_SAMPLE_SOURCES = {
   },
 } as const;
 
+const KHRONOS_COSTUME_SOURCES = {
+  sunglassesKhronos: {
+    name: 'Khronos glTF Sample Assets - Sunglasses Khronos',
+    url: 'https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SunglassesKhronos',
+    license: 'CC-BY-4.0',
+    attribution: 'Darmstadt Graphics Group GmbH; Eric Chadwick for model, textures, and README images; Khronos Group logo and 3D Commerce logo marks',
+  },
+  animatedColorsCube: {
+    name: 'Khronos glTF Sample Assets - Animated Colors Cube',
+    url: 'https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AnimatedColorsCube',
+    license: 'CC0',
+    attribution: 'Ed Mackey for Everything',
+  },
+  clearCoatCarPaint: {
+    name: 'Khronos glTF Sample Assets - Clear Coat Car Paint',
+    url: 'https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ClearCoatCarPaint',
+    license: 'CC0',
+    attribution: 'Eric Chadwick for Everything',
+  },
+} as const;
+
 export const allWardrobeItems: readonly WardrobeItem[] = [
   {
     id: 'top-hat',
@@ -135,6 +156,16 @@ export const allWardrobeItems: readonly WardrobeItem[] = [
     tags: ['pirate', 'adventure'],
   },
   {
+    id: 'khronos-shades',
+    label: 'Khronos Shades',
+    slot: 'face',
+    kind: 'glb',
+    assetPath: '/models/accessories/khronos-shades.glb',
+    source: KHRONOS_COSTUME_SOURCES.sunglassesKhronos,
+    transform: { anchor: 'faceBridge', position: [0, 0.002, 0.012], rotation: [0, 0, 0], scale: 0.54 },
+    tags: ['glb', 'shiny'],
+  },
+  {
     id: 'bowtie',
     label: 'Bowtie',
     slot: 'neck',
@@ -173,6 +204,16 @@ export const allWardrobeItems: readonly WardrobeItem[] = [
     source: KHRONOS_SAMPLE_SOURCES.clearcoatWicker,
     transform: { anchor: 'chestFront', position: [0, -0.035, 0.01], rotation: [0, 0, 0], scale: 0.055 },
     tags: ['charm', 'glb'],
+  },
+  {
+    id: 'spectrum-charm',
+    label: 'Spectrum Charm',
+    slot: 'neck',
+    kind: 'glb',
+    assetPath: '/models/accessories/spectrum-charm.glb',
+    source: KHRONOS_COSTUME_SOURCES.animatedColorsCube,
+    transform: { anchor: 'chestFront', position: [0, -0.032, 0.018], rotation: [0.18, 0.28, 0], scale: 0.034 },
+    tags: ['glb', 'colorful'],
   },
   {
     id: 'sweater',
@@ -243,6 +284,16 @@ export const allWardrobeItems: readonly WardrobeItem[] = [
     source: KHRONOS_SAMPLE_SOURCES.compareClearcoat,
     transform: { anchor: 'upperBack', position: [0, -0.01, -0.025], rotation: [0, 0, 0], scale: 0.045 },
     tags: ['shiny', 'glb'],
+  },
+  {
+    id: 'clearcoat-shield',
+    label: 'Clearcoat Shield',
+    slot: 'back',
+    kind: 'glb',
+    assetPath: '/models/accessories/clearcoat-shield.glb',
+    source: KHRONOS_COSTUME_SOURCES.clearCoatCarPaint,
+    transform: { anchor: 'upperBack', position: [0, -0.004, -0.026], rotation: [0.24, 0, 0], scale: 0.038 },
+    tags: ['glb', 'shiny'],
   },
   {
     id: 'socks',
